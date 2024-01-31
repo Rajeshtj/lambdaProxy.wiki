@@ -1,0 +1,10 @@
+Welcome to the ProxySonarServer wiki!
+
+## List of API's for sonarqube WebApi:
+
+### Sample URL
+
+https://nkat0vxlya.execute-api.us-east-1.amazonaws.com/proxy/testproxy/products/operations
+
+
+
